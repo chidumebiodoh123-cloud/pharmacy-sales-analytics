@@ -1,0 +1,5 @@
+# Raw SQL dump exceeds GitHub's 50 MB recommended file limit
+*.sql
+__pycache__/
+.DS_Store
+desktop.ini
